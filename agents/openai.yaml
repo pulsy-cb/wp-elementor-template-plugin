@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native WP Elementor + Astra"
+  short_description: "Build persistent native Elementor/Astra sites"
+  default_prompt: "Use $wp-elementor-template-plugin to build or migrate this WordPress site with native Elementor controls and Astra settings, global design variables, and no presentation CSS classes or external page CSS."
